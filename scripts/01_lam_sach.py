@@ -15,7 +15,10 @@ df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce").fillna(0
 df["SeniorCitizen"] = df["SeniorCitizen"].map({0: "No", 1: "Yes"})
 print("Trùng customerID:", df["customerID"].duplicated().sum(), "| Thiếu dữ liệu còn lại:", int(df.isna().sum().sum()))
 
-df.to_csv(ROOT / "data" / "telco_churn_clean.csv", index=False)
+# CSV: ghi vai trò ngay trong tên cột theo cú pháp của Orange (cD# = target phân loại, mS# = meta chuỗi)
+# để mở bằng widget File vẫn nhận đúng Churn là biến mục tiêu
+df.rename(columns={"Churn": "cD#Churn", "customerID": "mS#customerID"}).to_csv(
+    ROOT / "data" / "telco_churn_clean.csv", index=False)
 
 # File .tab định dạng gốc của Orange: dòng 1 tên cột, dòng 2 kiểu, dòng 3 vai trò
 numeric = {"tenure", "MonthlyCharges", "TotalCharges"}

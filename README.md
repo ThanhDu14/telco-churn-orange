@@ -4,7 +4,14 @@ Bộ dữ liệu: Telco Customer Churn (7.043 khách hàng, 21 cột).
 
 ## Mở workflow
 1. Cài Orange 3 (https://orangedatamining.com/download/).
-2. Mở `Telco_Churn_Orange.ows` (File → Open). Giữ nguyên thư mục `data/` nằm cạnh file `.ows`.
+2. **Giải nén toàn bộ** ZIP trước (không mở `.ows` ngay trong file ZIP).
+3. Mở `Telco_Churn_Orange.ows` (File → Open). Giữ nguyên thư mục `data/` nằm cạnh file `.ows`.
+
+### Xử lý lỗi thường gặp
+- **Các mô hình hiện dấu X, báo "Data has no target variable"**: widget File chưa nhận cột `Churn` làm biến mục tiêu.
+  Bấm đúp widget File → chọn lại `data/telco_churn_clean.tab`, hoặc trong bảng Columns đặt Role của `Churn` = **target** → Apply.
+  (Từ bản cập nhật này, `telco_churn_clean.csv` cũng đã ghi sẵn vai trò trong tên cột: `cD#Churn` = target, `mS#customerID` = meta.)
+- **Widget File báo không tìm thấy file**: bấm nút `…` và chọn `data/telco_churn_clean.tab`.
 
 ## Cấu trúc
 | Thư mục / file | Nội dung |

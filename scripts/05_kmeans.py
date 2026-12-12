@@ -24,7 +24,7 @@ for k in range(2, 9):
 best = max(sil, key=sil.get)
 print("Silhouette:", {k: round(v, 3) for k, v in sil.items()}, "-> k tốt nhất =", best)
 
-df = pd.read_csv(ROOT / "data" / "telco_churn_clean.csv")
+df = pd.read_csv(ROOT / "data" / "telco_churn_clean.csv").rename(columns=lambda c: c.split("#")[-1])
 res = {"silhouette": sil, "best_k": best, "profiles": {}}
 for k in sorted({best, 3}):
     lab = KMeans(n_clusters=k, init="k-means++", n_init=10, max_iter=300, random_state=0).get_model(norm).labels

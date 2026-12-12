@@ -10,7 +10,7 @@ from sklearn.metrics import roc_curve, precision_score, recall_score, f1_score
 
 ROOT = Path(__file__).resolve().parents[1]
 FIG = ROOT / "figures"
-df = pd.read_csv(ROOT / "data" / "telco_churn_clean.csv")
+df = pd.read_csv(ROOT / "data" / "telco_churn_clean.csv").rename(columns=lambda c: c.split("#")[-1])
 R = json.load(open(ROOT / "data" / "ket_qua.json"))
 
 BLUE, ORANGE, AQUA, YELLOW, MAGENTA, GREEN = "#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"
