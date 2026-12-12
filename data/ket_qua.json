@@ -1,0 +1,403 @@
+{
+ "rank": {
+  "InfoGain": {
+   "gender": 5.34993367133918e-05,
+   "SeniorCitizen": 0.015259766252591622,
+   "Partner": 0.0165241345194036,
+   "Dependents": 0.0208718459010927,
+   "tenure": 0.09399434399448992,
+   "PhoneService": 0.00010410414107420163,
+   "MultipleLines": 0.0011559822717335244,
+   "InternetService": 0.08017660077300492,
+   "OnlineSecurity": 0.09330959465940625,
+   "OnlineBackup": 0.06750705167901994,
+   "DeviceProtection": 0.06335870722199954,
+   "TechSupport": 0.09092013620839579,
+   "StreamingTV": 0.046033477531786104,
+   "StreamingMovies": 0.04616761128476621,
+   "Contract": 0.14203773193805125,
+   "PaperlessBilling": 0.027691665182286385,
+   "PaymentMethod": 0.06422686246078335,
+   "MonthlyCharges": 0.039779520093702336,
+   "TotalCharges": 0.040031068575796525
+  },
+  "GainRatio": {
+   "gender": 5.3502829419728744e-05,
+   "SeniorCitizen": 0.02386498391698876,
+   "Partner": 0.016537874560883722,
+   "Dependents": 0.02369681451389209,
+   "tenure": 0.046999373936219134,
+   "PhoneService": 0.00022686687827725067,
+   "MultipleLines": 0.0008504777978588937,
+   "InternetService": 0.05244106217492044,
+   "OnlineSecurity": 0.06236189990622251,
+   "OnlineBackup": 0.04414280094029396,
+   "DeviceProtection": 0.041439629034250976,
+   "TechSupport": 0.06065288116902781,
+   "StreamingTV": 0.02994685312203642,
+   "StreamingMovies": 0.030031283990155103,
+   "Contract": 0.09857347854350781,
+   "PaperlessBilling": 0.028392375398459537,
+   "PaymentMethod": 0.032549756170640265,
+   "MonthlyCharges": 0.01988978939680202,
+   "TotalCharges": 0.020015534724543513
+  },
+  "Gini": {
+   "gender": 2.8917981554132943e-05,
+   "SeniorCitizen": 0.008877024007185041,
+   "Partner": 0.008825118691623057,
+   "Dependents": 0.010515013955094743,
+   "tenure": 0.04933322647346683,
+   "PhoneService": 5.560361476225628e-05,
+   "MultipleLines": 0.00062724829349603,
+   "InternetService": 0.04054033914839511,
+   "OnlineSecurity": 0.047055571746071445,
+   "OnlineBackup": 0.03331609330161489,
+   "DeviceProtection": 0.030913852477445103,
+   "TechSupport": 0.04584862810857787,
+   "StreamingTV": 0.02071576691952909,
+   "StreamingMovies": 0.020796455478008513,
+   "Contract": 0.06557874902073718,
+   "PaperlessBilling": 0.014347038382689747,
+   "PaymentMethod": 0.03588087626224595,
+   "MonthlyCharges": 0.01978664826641907,
+   "TotalCharges": 0.021998180124075728
+  },
+  "Chi2": {
+   "gender": 0.2586986175941518,
+   "SeniorCitizen": 134.35154479888715,
+   "Partner": 82.41208263843043,
+   "Dependents": 133.03644287868082,
+   "tenure": 710.6108447457876,
+   "PhoneService": 0.09726062494293952,
+   "MultipleLines": 9.746920783402484,
+   "InternetService": 9.821028234177364,
+   "OnlineSecurity": 551.6115290655653,
+   "OnlineBackup": 230.08652017482268,
+   "DeviceProtection": 191.30313977903342,
+   "TechSupport": 523.3038660119686,
+   "StreamingTV": 7.490203185152099,
+   "StreamingMovies": 8.235399486751872,
+   "Contract": 1115.7801669729258,
+   "PaperlessBilling": 105.68086299962546,
+   "PaymentMethod": 58.49225048140666,
+   "MonthlyCharges": 227.13031760744673,
+   "TotalCharges": 296.80369962617044
+  }
+ },
+ "cv": {
+  "Logistic Regression": {
+   "AUC": 0.8439482054467091,
+   "CA": 0.8050546642055942,
+   "F1": 0.5979502196193265,
+   "Precision": 0.6604139715394567,
+   "Recall": 0.5462814339218833,
+   "CM": [
+    [
+     4649,
+     525
+    ],
+    [
+     848,
+     1021
+    ]
+   ]
+  },
+  "Random Forest": {
+   "AUC": 0.8309993603031828,
+   "CA": 0.7919920488428227,
+   "F1": 0.5570003023888721,
+   "Precision": 0.6404728789986092,
+   "Recall": 0.492776886035313,
+   "CM": [
+    [
+     4657,
+     517
+    ],
+    [
+     948,
+     921
+    ]
+   ]
+  },
+  "Gradient Boosting": {
+   "AUC": 0.8454578940717499,
+   "CA": 0.80335084481045,
+   "F1": 0.5879202618268372,
+   "Precision": 0.6621983914209115,
+   "Recall": 0.5286249331193151,
+   "CM": [
+    [
+     4670,
+     504
+    ],
+    [
+     881,
+     988
+    ]
+   ]
+  },
+  "Decision Tree": {
+   "AUC": 0.6276115007270786,
+   "CA": 0.7522362629561267,
+   "F1": 0.5038384987205005,
+   "Precision": 0.537621359223301,
+   "Recall": 0.4740502942750134,
+   "CM": [
+    [
+     4412,
+     762
+    ],
+    [
+     983,
+     886
+    ]
+   ]
+  },
+  "Naive Bayes": {
+   "AUC": 0.8225339770424747,
+   "CA": 0.731222490416016,
+   "F1": 0.6142245771347056,
+   "Precision": 0.4960500329163924,
+   "Recall": 0.8063135366506153,
+   "CM": [
+    [
+     3643,
+     1531
+    ],
+    [
+     362,
+     1507
+    ]
+   ]
+  },
+  "kNN": {
+   "AUC": 0.7443690444650299,
+   "CA": 0.758625585687917,
+   "F1": 0.4897959183673469,
+   "Precision": 0.557758031442242,
+   "Recall": 0.43659711075441415,
+   "CM": [
+    [
+     4527,
+     647
+    ],
+    [
+     1053,
+     816
+    ]
+   ]
+  }
+ },
+ "holdout": {
+  "Logistic Regression": {
+   "AUC": 0.8431079671793741,
+   "CA": 0.8064363464268812,
+   "F1": 0.6040658276863504,
+   "Precision": 0.6610169491525424,
+   "Recall": 0.5561497326203209,
+   "CM": [
+    [
+     1392,
+     160
+    ],
+    [
+     249,
+     312
+    ]
+   ]
+  },
+  "Random Forest": {
+   "AUC": 0.8274666005108697,
+   "CA": 0.795551348793185,
+   "F1": 0.5731225296442688,
+   "Precision": 0.6430155210643016,
+   "Recall": 0.5169340463458111,
+   "CM": [
+    [
+     1391,
+     161
+    ],
+    [
+     271,
+     290
+    ]
+   ]
+  },
+  "Gradient Boosting": {
+   "AUC": 0.8401912545711818,
+   "CA": 0.79649787032655,
+   "F1": 0.563894523326572,
+   "Precision": 0.6541176470588236,
+   "Recall": 0.49554367201426025,
+   "CM": [
+    [
+     1405,
+     147
+    ],
+    [
+     283,
+     278
+    ]
+   ]
+  },
+  "Decision Tree": {
+   "AUC": 0.6445308910818311,
+   "CA": 0.751538097491718,
+   "F1": 0.5214220601640839,
+   "Precision": 0.5335820895522388,
+   "Recall": 0.5098039215686274,
+   "CM": [
+    [
+     1302,
+     250
+    ],
+    [
+     275,
+     286
+    ]
+   ]
+  },
+  "Naive Bayes": {
+   "AUC": 0.8152329465056876,
+   "CA": 0.7274017983909133,
+   "F1": 0.6108108108108108,
+   "Precision": 0.49183895538628947,
+   "Recall": 0.8057040998217468,
+   "CM": [
+    [
+     1085,
+     467
+    ],
+    [
+     109,
+     452
+    ]
+   ]
+  },
+  "kNN": {
+   "AUC": 0.7511146562655052,
+   "CA": 0.7647893989588264,
+   "F1": 0.49129989764585463,
+   "Precision": 0.5769230769230769,
+   "Recall": 0.42780748663101603,
+   "CM": [
+    [
+     1376,
+     176
+    ],
+    [
+     321,
+     240
+    ]
+   ]
+  }
+ },
+ "holdout_n": [
+  4930,
+  2113
+ ],
+ "lr_coef": {
+  "gender=Female": -0.04393215314106453,
+  "gender=Male": -0.07242892935261422,
+  "SeniorCitizen=No": -0.14555017729974434,
+  "SeniorCitizen=Yes": 0.029189094794896307,
+  "Partner=No": -0.06726379889379056,
+  "Partner=Yes": -0.04909728360679162,
+  "Dependents=No": 0.013198379890565798,
+  "Dependents=Yes": -0.12955946241066546,
+  "tenure": -0.06365311759796127,
+  "PhoneService=No": 0.14112227352394968,
+  "PhoneService=Yes": -0.2574833560199296,
+  "MultipleLines=No": -0.23578774044954542,
+  "MultipleLines=No phone service": 0.14112227352394968,
+  "MultipleLines=Yes": -0.021695615616484972,
+  "InternetService=DSL": -0.33419461593132854,
+  "InternetService=Fiber optic": 0.3195189334425802,
+  "InternetService=No": -0.10168539998769371,
+  "OnlineSecurity=No": 0.22144308743793414,
+  "OnlineSecurity=No internet service": -0.10168539998769371,
+  "OnlineSecurity=Yes": -0.23611876993446268,
+  "OnlineBackup=No": 0.09506424965988905,
+  "OnlineBackup=No internet service": -0.10168539998769371,
+  "OnlineBackup=Yes": -0.10973993218368495,
+  "DeviceProtection=No": 0.03261513649439311,
+  "DeviceProtection=No internet service": -0.10168539998769371,
+  "DeviceProtection=Yes": -0.04729081902276722,
+  "TechSupport=No": 0.21984118605724876,
+  "TechSupport=No internet service": -0.10168539998769371,
+  "TechSupport=Yes": -0.2345168685392526,
+  "StreamingTV=No": -0.0815750408004122,
+  "StreamingTV=No internet service": -0.10168539998769371,
+  "StreamingTV=Yes": 0.06689935827527749,
+  "StreamingMovies=No": -0.08700165899349224,
+  "StreamingMovies=No internet service": -0.10168539998769371,
+  "StreamingMovies=Yes": 0.07232597647438728,
+  "Contract=Month-to-month": 0.5572561957013953,
+  "Contract=One year": -0.1742634927857523,
+  "Contract=Two year": -0.4993537854008776,
+  "PaperlessBilling=No": -0.22082047567687355,
+  "PaperlessBilling=Yes": 0.10445939312149194,
+  "PaymentMethod=Bank transfer (automatic)": -0.07282791604261991,
+  "PaymentMethod=Credit card (automatic)": -0.16773144067283102,
+  "PaymentMethod=Electronic check": 0.2526457963861695,
+  "PaymentMethod=Mailed check": -0.1284475222171067,
+  "MonthlyCharges": 0.0025472072872471134,
+  "TotalCharges": 0.0003638806610122439
+ },
+ "rf_importance": {
+  "gender=Female": 0.013838353969170535,
+  "gender=Male": 0.014685327662181428,
+  "SeniorCitizen=No": 0.01230134516585287,
+  "SeniorCitizen=Yes": 0.012031954860503229,
+  "Partner=No": 0.012716178991040742,
+  "Partner=Yes": 0.012434118849593726,
+  "Dependents=No": 0.011666399761155669,
+  "Dependents=Yes": 0.010235031493496385,
+  "tenure": 0.1429352008090111,
+  "PhoneService=No": 0.0029268096797464547,
+  "PhoneService=Yes": 0.002820579236340197,
+  "MultipleLines=No": 0.0118774697738453,
+  "MultipleLines=No phone service": 0.002985504290606539,
+  "MultipleLines=Yes": 0.012315144198251887,
+  "InternetService=DSL": 0.014413347147330701,
+  "InternetService=Fiber optic": 0.03579026806853512,
+  "InternetService=No": 0.005806232791354161,
+  "OnlineSecurity=No": 0.030675058047121298,
+  "OnlineSecurity=No internet service": 0.0011000880996881294,
+  "OnlineSecurity=Yes": 0.015440843365200768,
+  "OnlineBackup=No": 0.01972231022664536,
+  "OnlineBackup=No internet service": 0.004408755411437812,
+  "OnlineBackup=Yes": 0.010738753384806711,
+  "DeviceProtection=No": 0.012846427571033336,
+  "DeviceProtection=No internet service": 0.0049725599217466795,
+  "DeviceProtection=Yes": 0.01021329436821447,
+  "TechSupport=No": 0.03462899347548582,
+  "TechSupport=No internet service": 0.005643202779241535,
+  "TechSupport=Yes": 0.01424086506178215,
+  "StreamingTV=No": 0.010700099094659856,
+  "StreamingTV=No internet service": 0.004125736174234901,
+  "StreamingTV=Yes": 0.010716408638173965,
+  "StreamingMovies=No": 0.01006795694855429,
+  "StreamingMovies=No internet service": 0.0026985137098360775,
+  "StreamingMovies=Yes": 0.010556976373513431,
+  "Contract=Month-to-month": 0.05228103472360034,
+  "Contract=One year": 0.014762974276361956,
+  "Contract=Two year": 0.02077287056075731,
+  "PaperlessBilling=No": 0.014235575183636927,
+  "PaperlessBilling=Yes": 0.01450161825192864,
+  "PaymentMethod=Bank transfer (automatic)": 0.01041683555406416,
+  "PaymentMethod=Credit card (automatic)": 0.01123303549035703,
+  "PaymentMethod=Electronic check": 0.03377091342064379,
+  "PaymentMethod=Mailed check": 0.00956414785721187,
+  "MonthlyCharges": 0.12262760802706325,
+  "TotalCharges": 0.15055727725498225
+ },
+ "tree_text": "       [2220. 1655.] Contract Month-to-month\n         [829. 394.]     InternetService DSL\n         [246. 252.]         TotalCharges ≤ 309.10\n         [583. 142.]         TotalCharges > 309.10\n       [ 966. 1162.]     InternetService Fiber optic\n         [319. 717.]         tenure ≤ 15\n         [647. 445.]         tenure > 15\n         [425.  99.]     InternetService No\n         [104.  60.]         TotalCharges ≤ 33.20\n         [321.  39.]         TotalCharges > 33.20\n       [1307.  166.] Contract One year\n         [418.  29.]     StreamingMovies No\n         [119.   3.]         PaymentMethod Bank transfer (automatic)\n         [126.   6.]         PaymentMethod Credit card (automatic)\n           [82. 14.]         PaymentMethod Electronic check\n           [91.  6.]         PaymentMethod Mailed check\n         [355.   9.]     StreamingMovies No internet service\n         [534. 128.]     StreamingMovies Yes\n         [321.  53.]         MonthlyCharges ≤ 99.15\n         [213.  75.]         MonthlyCharges > 99.15\n       [1647.   48.] Contract Two year\n",
+ "lr_best_threshold": {
+  "threshold": 0.33,
+  "precision": 0.5602310231023102,
+  "recall": 0.7265917602996255,
+  "f1": 0.6326578150477522
+ }
+}
